@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.tdb.demo</groupId>
-	<artifactId>tdb-booking-backend.demo</artifactId>
+	<artifactId>temple-demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
